@@ -1,12 +1,12 @@
 {
     "appli":  "fab.ephemeride",
-    "version":  "0.6",
-    "code":  7,
-    "fichier":  "ephemeride-0.6.apk",
-    "bin_url":  "https://raw.githubusercontent.com/wizhard2006/mises-a-jour/main/ephemeride/ephemeride-0.6.apk",
+    "version":  "0.6.2",
+    "code":  9,
+    "fichier":  "ephemeride-0.6.2.apk",
+    "bin_url":  "https://raw.githubusercontent.com/wizhard2006/mises-a-jour/main/ephemeride/ephemeride-0.6.2.apk",
     "taille":  37394,
-    "sha256":  "a181af6d7600beccd44528edd13133c4f9cced0ad2c5cb1fe45ffaa5856d951a",
-    "md5":  "bf9898e434089fbf765e4a9b15c78838",
+    "sha256":  "8c58d33ca77fee1e3229b0d0231a7b5442de221d6660598a4036078309da4a5f",
+    "md5":  "b8445efb54c26e742df258fd88a756d5",
     "date":  "2026-12-18",
-    "notes":  "Première version avec mise à jour à distance"
+    "notes":  "Rouvre l\u0027éphéméride après une mise à jour (essai de mise à jour à distance)"
 }
