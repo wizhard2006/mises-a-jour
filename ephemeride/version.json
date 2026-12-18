@@ -1,12 +1,12 @@
 {
     "appli":  "fab.ephemeride",
-    "version":  "0.6.2",
-    "code":  9,
-    "fichier":  "ephemeride-0.6.2.apk",
-    "bin_url":  "https://raw.githubusercontent.com/wizhard2006/mises-a-jour/main/ephemeride/ephemeride-0.6.2.apk",
-    "taille":  37394,
-    "sha256":  "8c58d33ca77fee1e3229b0d0231a7b5442de221d6660598a4036078309da4a5f",
-    "md5":  "b8445efb54c26e742df258fd88a756d5",
+    "version":  "0.6.3",
+    "code":  10,
+    "fichier":  "ephemeride-0.6.3.apk",
+    "bin_url":  "https://raw.githubusercontent.com/wizhard2006/mises-a-jour/main/ephemeride/ephemeride-0.6.3.apk",
+    "taille":  41490,
+    "sha256":  "6b16b70543bf1f972328cb97b79935362474b25569213455daa92eafe1f38136",
+    "md5":  "86273e424f4f1b7995d89e30391cec60",
     "date":  "2026-12-18",
-    "notes":  "Rouvre l\u0027éphéméride après une mise à jour (essai de mise à jour à distance)"
+    "notes":  "Messages ntfy : mise à jour, signe de vie la nuit, batterie à chaque dizaine"
 }
